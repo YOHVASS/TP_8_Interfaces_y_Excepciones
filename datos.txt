@@ -1,0 +1,3 @@
+La Seguridad en la lectura de archivos es fundamental en la informatica 
+
+C:\Users\admin\Desktop\Programacion II\Java\TP_8_Interfaces y Excepciones\datos.txt
